@@ -24,6 +24,11 @@ fog_density = 0.005
 fog_sky_affect = 0.01
 fog_height_density = 0.25
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kv3c4"]
+albedo_color = Color(1.0588765e-06, 0.6459744, 0.68882877, 1)
+metallic = 0.5
+roughness = 0.5
+
 [node name="Main" type="Node3D" unique_id=2037401107]
 script = ExtResource("1_o5qli")
 
@@ -52,6 +57,73 @@ spawn_path = NodePath("../..")
 [node name="Playground" type="Node3D" parent="." unique_id=587530051]
 
 [node name="groundplane" parent="Playground" unique_id=1016691539 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029472351, 0, 0.16466713)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Playground" unique_id=1662060206]
+transform = Transform3D(0.19156225, 0, 0.9814805, 0, 1, 0, -0.9814805, 0, 0.19156225, 8.899929, 0.25271225, -17.022331)
+use_collision = true
+size = Vector3(1.5, 1, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Playground" unique_id=619941843]
+transform = Transform3D(0.27637497, 0, 0.9610499, 0, 1, 0, -0.9610499, 0, 0.27637497, 10.20659, 0.66563463, -20.657158)
+use_collision = true
+size = Vector3(1.5, 2, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Playground" unique_id=2055250664]
+transform = Transform3D(0.018219665, 0, 0.999834, 0, 1, 0, -0.999834, 0, 0.018219665, 12.6690445, 0.9033365, -24.05458)
+use_collision = true
+size = Vector3(1.5, 2, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Playground" unique_id=836689818]
+transform = Transform3D(0.018219665, 0, 0.999834, 0, 1, 0, -0.999834, 0, 0.018219665, 15.847908, 3.9169426, -45.35872)
+use_collision = true
+size = Vector3(1.5, 10, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Playground" unique_id=1651314842]
+transform = Transform3D(0.6620888, 0, 0.74942553, 0, 1, 0, -0.74942553, 0, 0.6620888, 12.6690445, 0.92209196, -29.54504)
+use_collision = true
+size = Vector3(1.5, 2, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Playground" unique_id=1052632624]
+transform = Transform3D(-0.5000001, 0.13846116, -0.85488516, 0, 0.9871362, 0.1598812, 0.8660255, 0.079940595, -0.49356824, 14.493907, 1.0141068, -33.903263)
+use_collision = true
+size = Vector3(1.5, 4, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Playground" unique_id=43296737]
+transform = Transform3D(-0.7205512, 0, -0.6934019, 0, 0.99999994, 0, 0.6934019, 0, -0.7205512, 16.04283, 1.7479916, -38.610184)
+use_collision = true
+size = Vector3(1.5, 4, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Playground" unique_id=748978945]
+transform = Transform3D(-0.7205512, 0, -0.6934019, 0, 0.99999994, 0, 0.6934019, 0, -0.7205512, 15.014364, -0.24272442, -43.9195)
+use_collision = true
+size = Vector3(1.5, 10, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="Playground" unique_id=1232461177]
+transform = Transform3D(0.5343523, 0, 0.84526205, 0, 0.99999994, 0, -0.84526205, 0, 0.5343523, 14.747015, 0.63943624, -45.727913)
+use_collision = true
+size = Vector3(1.5, 10, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Playground" unique_id=642117977]
+transform = Transform3D(0.96077925, 0, -0.2773147, 0, 0.99999994, 0, 0.2773147, 0, 0.96077925, 16.506258, 1.7224255, -46.52124)
+use_collision = true
+size = Vector3(1.5, 10, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="Playground" unique_id=1945241559]
+transform = Transform3D(0.96077925, 0, -0.2773147, 0, 0.99999994, 0, 0.2773147, 0, 0.96077925, 16.867346, 2.2971935, -45.987114)
+use_collision = true
+size = Vector3(1.5, 11.149536, 1.5)
+material = SubResource("StandardMaterial3D_kv3c4")
 
 [connection signal="pressed" from="CanvasLayer/Host" to="." method="_on_host_pressed"]
 [connection signal="spawned" from="SpawnPoint/MultiplayerSpawner" to="." method="_on_multiplayer_spawner_spawned"]
